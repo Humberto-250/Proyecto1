@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink English Club - Clases de Inglés Personalizadas</title>
+    <!-- Tailwind CSS para maquetación rápida -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons para iconografía -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Vinculación del archivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="sticky top-0 z-50 bg-opacity-90 backdrop-blur-md border-b border-contrast header-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-3xl font-extrabold tracking-wider text-main">
+                    pink<span class="text-rose-400 font-light">.</span>
+                </span>
+                <span class="text-xs uppercase tracking-widest px-2 py-1 bg-white rounded-full font-semibold border border-contrast">English Club</span>
+            </a>
+
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#por-que" class="hover:opacity-70 transition-opacity" id="Estilo-Nav">¿Por qué inglés?</a>
+                <a href="#dirigido" class="hover:opacity-70 transition-opacity" id="Estilo-Nav">¿Para quién?</a>
+                <a href="#planes" class="hover:opacity-70 transition-opacity" id="Estilo-Nav">Planes</a>
+                <a href="#inscripcion" class="hover:opacity-70 transition-opacity" id="Estilo-Nav">Inscripción</a>
+                <a href="#agendar" class="hover:opacity-70 transition-opacity" id="Estilo-Nav">Agendar Cita</a>
+            </nav>
+
+            <div class="hidden md:flex items-center">
+                <a href="https://wa.me/528341036565" target="_blank" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm text-white bg-pink-accent transition-all hover:scale-105">
+                    <i data-lucide="phone" class="w-4 h-4 mr-2"></i> Contáctanos
+                </a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 space-y-3 border-t border-contrast menu-movil">
+            <a href="#por-que" class="block py-2 text-base font-medium border-b border-gray-200">¿Por qué inglés?</a>
+            <a href="#dirigido" class="block py-2 text-base font-medium border-b border-gray-200">¿Para quién?</a>
+            <a href="#planes" class="block py-2 text-base font-medium border-b border-gray-200">Planes</a>
+            <a href="#inscripcion" class="block py-2 text-base font-medium border-b border-gray-200">Inscripción</a>
+            <a href="#agendar" class="block py-2 text-base font-medium">Agendar Cita</a>
+            <a href="https://wa.me/528341036565" target="_blank" class="w-full text-center block py-3 rounded-full text-white bg-pink-accent font-semibold">
+                Enviar WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        
+        <!-- SECCIÓN HERO (INICIO) -->
+        <section class="relative overflow-hidden py-20 lg:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-white border border-contrast">
+                        🌞 Clases Presenciales de Verano
+                    </span>
+                    <h1 class="text-4xl sm:text-6xl font-black leading-tight tracking-tight">
+                        Aprende inglés este verano <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-amber-600">sin aburrirte ni estresarte</span>
+                    </h1>
+                    <p class="text-lg opacity-90 leading-relaxed max-w-2xl">
+                        En <span class="font-bold">Pink English Club</span> diseñamos clases de inglés personalizadas de 50 minutos. Te evaluamos con un examen diagnóstico gratis para avanzar exactamente a tu ritmo. ¡Todo el material está incluido!
+                    </p>
+                    
+
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="#agendar" class="px-8 py-4 rounded-full font-bold text-center text-white bg-pink-accent shadow-lg transition-transform hover:scale-105">
+                            Agenda tu examen diagnóstico gratis
+                        </a>
+                        <a href="#planes" class="px-8 py-4 rounded-full font-bold text-center border border-contrast hover:bg-white hover:bg-opacity-50 transition-colors" id="Etiqueta-Costos-Planes">
+                            Ver costos y planes
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <div class="w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-contrast absolute top-10 right-10 -z-10 opacity-60 filter blur-xl"></div>
+                    <div class="bg-white p-8 rounded-3xl shadow-xl border border-contrast max-w-sm w-full space-y-6 relative">
+                        <div class="absolute -top-6 -right-6 w-16 h-16 bg-pink-accent rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg transform rotate-12">
+                            🇬🇧
+                        </div>
+                        <h3 class="text-xl font-bold tracking-tight">¿Qué te espera en Pink?</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-3">
+                                <span class="p-1.5 bg-green-100 text-green-800 rounded-full"><i data-lucide="check" class="w-4 h-4"></i></span>
+                                <span class="text-sm font-medium">Atención 100% personalizada</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="p-1.5 bg-green-100 text-green-800 rounded-full"><i data-lucide="check" class="w-4 h-4"></i></span>
+                                <span class="text-sm font-medium">Clases presenciales de 50 minutos</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="p-1.5 bg-green-100 text-green-800 rounded-full"><i data-lucide="check" class="w-4 h-4"></i></span>
+                                <span class="text-sm font-medium">Cualquier nivel de inglés</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="p-1.5 bg-green-100 text-green-800 rounded-full"><i data-lucide="check" class="w-4 h-4"></i></span>
+                                <span class="text-sm font-medium">Material de estudio ya incluido</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ¿POR QUÉ APRENDER INGLÉS? -->
+        <section id="por-que" class="py-20 bg-contrast-light border-y border-contrast">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto space-y-4">
+                    <h2 class="text-3xl sm:text-4xl font-black">¿Por qué aprender inglés con nosotros?</h2>
+                    <p class="opacity-80">Aprender un nuevo idioma es un entrenamiento constante que te abrirá las puertas del mundo.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-contrast transition-all hover:-translate-y-1 hover:shadow-md">
+                        <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-6">
+                            <i data-lucide="plane" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Viaja con confianza</h3>
+                        <p class="text-sm opacity-80">Si siempre piensas <em>“Nadie me va a entender”</em>, aquí tienes la solución definitiva para moverte con seguridad.</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-contrast transition-all hover:-translate-y-1 hover:shadow-md">
+                        <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mb-6">
+                            <i data-lucide="tv" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Ver series sin subtítulos</h3>
+                        <p class="text-sm opacity-80">Disfruta tu serie favorita sin tener que leer la pantalla. Vive la actuación original al máximo.</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-contrast transition-all hover:-translate-y-1 hover:shadow-md">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-6">
+                            <i data-lucide="briefcase" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Oportunidades de trabajo</h3>
+                        <p class="text-sm opacity-80">No solo es aprendizaje de aula, es un entrenamiento mental ("ejercimiento") para conseguir mejores ofertas laborables.</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-contrast transition-all hover:-translate-y-1 hover:shadow-md">
+                        <div class="w-12 h-12 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-6">
+                            <i data-lucide="users" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Habla con más personas</h3>
+                        <p class="text-sm opacity-80">Si eres una persona extrovertida y quieres hacer amigos de todo el planeta, este club es para ti.</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-contrast transition-all hover:-translate-y-1 hover:shadow-md md:col-span-2 lg:col-span-2">
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-6">
+                            <i data-lucide="music" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Entender tus canciones favoritas</h3>
+                        <p class="text-sm opacity-80">Comprender las letras de tu música favorita te permitirá conectar y sentir las canciones con mucha más fuerza.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ¿A QUIÉN VA DIRIGIDO? -->
+        <section id="dirigido" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-black mb-6">¿Para quién es Pink English Club?</h2>
+                        <p class="opacity-80 mb-8">Especialmente diseñado para personas principiantes o que buscan mejorar su inglés mediante un enfoque personalizado por edades:</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex gap-4 p-4 rounded-xl bg-white border border-contrast">
+                                <div class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-pink-700 flex-shrink-0 font-bold">👦</div>
+                                <div>
+                                    <h4 class="font-bold text-base">Niños (Primaria)</h4>
+                                    <p class="text-xs opacity-70">Dinámico y divertido, adaptado al ritmo infantil sin estrés académico.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 p-4 rounded-xl bg-white border border-contrast">
+                                <div class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-pink-700 flex-shrink-0 font-bold">🎒</div>
+                                <div>
+                                    <h4 class="font-bold text-base">Adolescentes</h4>
+                                    <p class="text-xs opacity-70">Conversación y nivelación escolar para el futuro académico.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 p-4 rounded-xl bg-white border border-contrast">
+                                <div class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-pink-700 flex-shrink-0 font-bold">💼</div>
+                                <div>
+                                    <h4 class="font-bold text-base">Adultos (+18)</h4>
+                                    <p class="text-xs opacity-70">Inglés práctico e ideal para comunicación laboral o de viajes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-contrast-medium p-8 sm:p-12 rounded-3xl border border-contrast space-y-6">
+                        <span class="px-3 py-1 bg-white border border-contrast rounded-full text-xs font-bold uppercase tracking-wider">Nuestro Método</span>
+                        <h3 class="text-2xl font-black">¿Cómo lo personalizamos?</h3>
+                        <p class="text-sm opacity-80 leading-relaxed">
+                            Realizamos un examen de ubicación diagnóstico sin costo para encontrar tus áreas de oportunidad. Con base en ello, diseñamos el plan y tú configuras tus horarios personalizados.
+                        </p>
+                        <div class="p-4 bg-white rounded-2xl border border-contrast flex items-center gap-4">
+                            <div class="w-12 h-12 bg-rose-100 text-rose-700 rounded-xl flex items-center justify-center font-bold text-xl">%</div>
+                            <div>
+                                <h4 class="font-bold text-xs uppercase opacity-65">Evaluación inicial</h4>
+                                <p class="text-sm font-black text-rose-600">¡Examen diagnóstico 100% gratis!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: PLANES Y COSTOS -->
+        <section id="planes" class="py-20 bg-contrast-light border-y border-contrast">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto space-y-4">
+                    <h2 class="text-3xl sm:text-4xl font-black">Planes y Costos</h2>
+                    <p class="opacity-80">El proceso de inscripción es el mismo, solo cambian las tarifas según la etapa escolar.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-16">
+                    <!-- Primaria -->
+                    <div class="bg-white rounded-3xl p-8 border border-contrast shadow-sm flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs font-bold uppercase tracking-wider">Niños</span>
+                            <h3 class="text-2xl font-black">Primaria</h3>
+                            <div class="pt-4 flex items-baseline">
+                                <span class="text-5xl font-black tracking-tight text-main">$350</span>
+                                <span class="text-sm opacity-60 ml-2">MXN</span>
+                            </div>
+                        </div>
+                        <ul class="space-y-3 my-8 pt-6 border-t border-gray-100 text-sm">
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-rose-500"></i> Clases presenciales de 50 minutos</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-rose-500"></i> Material didáctico incluido</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-rose-500"></i> Examen de diagnóstico gratis</li>
+                        </ul>
+                        <a href="#agendar" class="block w-full py-3.5 rounded-full text-center font-bold text-white bg-pink-accent shadow-sm">Inscribirse</a>
+                    </div>
+
+                    <!-- Secundaria o +18 -->
+                    <div class="bg-white rounded-3xl p-8 border border-rose-200 shadow-md flex flex-col justify-between relative">
+                        <div class="space-y-4">
+                            <span class="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-xs font-bold uppercase tracking-wider">Jóvenes y Adultos</span>
+                            <h3 class="text-2xl font-black">Secundaria o +18</h3>
+                            <div class="pt-4 flex items-baseline">
+                                <span class="text-5xl font-black tracking-tight text-main">$550</span>
+                                <span class="text-sm opacity-60 ml-2">MXN</span>
+                            </div>
+                        </div>
+                        <ul class="space-y-3 my-8 pt-6 border-t border-gray-100 text-sm">
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-rose-500"></i> Clases personalizadas de 50 minutos</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-rose-500"></i> Material didáctico incluido</li>
+                            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-rose-500"></i> Horarios flexibles totalmente personalizados</li>
+                        </ul>
+                        <a href="#agendar" class="block w-full py-3.5 rounded-full text-center font-bold text-white bg-pink-accent shadow-sm">Inscribirse</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: CALENDARIO -->
+        <section id="agendar" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="px-3 py-1 bg-white border border-contrast rounded-full text-xs font-bold uppercase tracking-wider">📆 Citas Online</span>
+                        <h2 class="text-3xl sm:text-4xl font-black leading-tight">Reserva tu Examen Diagnóstico Gratis</h2>
+                        <p class="opacity-80">Elige el día y la hora para tu evaluación presencial personalizada.</p>
+                        <div class="p-4 bg-white rounded-2xl border border-contrast flex items-start gap-3 shadow-sm max-w-md">
+                            <div class="p-2 rounded-xl bg-rose-100 text-rose-700">
+                                <i data-lucide="clock" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm">Horarios del Club</h4>
+                                <p class="text-xs opacity-85 mt-0.5">Abierto de lunes a sábado de 9:00 AM a 7:00 PM.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-contrast shadow-xl space-y-6">
+                        <div>
+                            <label class="block text-sm font-bold uppercase tracking-wider mb-3">1. Selecciona el día</label>
+                            <input type="date" id="calendar-date-input" class="w-full p-4 rounded-xl border border-contrast bg-gray-50 text-base font-medium focus:outline-none focus:ring-2 focus:ring-rose-300">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold uppercase tracking-wider mb-3">2. Selecciona la hora (Módulos de 50 min)</label>
+                            <div id="time-slots-container" class="grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
+                        </div>
+                        <div class="space-y-4 pt-4 border-t border-gray-100">
+                            <label class="block text-sm font-bold uppercase tracking-wider">3. Tus datos</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <input type="text" id="sched-name" placeholder="Tu nombre completo" class="p-4 rounded-xl border border-contrast bg-gray-50 focus:outline-none focus:ring-2 focus:ring-rose-300">
+                                <select id="sched-level" class="p-4 rounded-xl border border-contrast bg-gray-50 focus:outline-none focus:ring-2 focus:ring-rose-300">
+                                    <option value="" disabled selected>Etapa Escolar / Nivel</option>
+                                    <option value="Primaria">Primaria (Niños)</option>
+                                    <option value="Secundaria">Secundaria</option>
+                                    <option value="Adulto (+18)">Adulto (+18)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button id="btn-submit-booking" class="w-full py-4 rounded-full font-bold text-white bg-pink-accent shadow-md flex items-center justify-center gap-2">
+                            <i data-lucide="calendar-check" class="w-5 h-5"></i> Agendar Examen
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: CÓMO INSCRIBIRSE -->
+        <section id="inscripcion" class="py-20 bg-contrast-light border-t border-contrast">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-black">Pasos para inscribirse</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8">
+                    <div class="bg-white p-6 rounded-2xl border border-contrast text-center relative pt-8">
+                        <span class="absolute -top-5 left-1/2 transform -translate-x-1/2 w-10 h-10 rounded-full bg-pink-accent text-white font-black flex items-center justify-center border-4 border-white">1</span>
+                        <h4 class="font-bold text-base">Manda Mensaje</h4>
+                        <p class="text-xs opacity-75 mt-1">Escríbenos por DM a Instagram o WhatsApp.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-contrast text-center relative pt-8">
+                        <span class="absolute -top-5 left-1/2 transform -translate-x-1/2 w-10 h-10 rounded-full bg-pink-accent text-white font-black flex items-center justify-center border-4 border-white">2</span>
+                        <h4 class="font-bold text-base">Aporta tus datos</h4>
+                        <p class="text-xs opacity-75 mt-1">Comparte tu información básica.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-contrast text-center relative pt-8">
+                        <span class="absolute -top-5 left-1/2 transform -translate-x-1/2 w-10 h-10 rounded-full bg-pink-accent text-white font-black flex items-center justify-center border-4 border-white">3</span>
+                        <h4 class="font-bold text-base">Examen Diagnóstico</h4>
+                        <p class="text-xs opacity-75 mt-1">Evaluación presencial completamente gratis.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-contrast text-center relative pt-8">
+                        <span class="absolute -top-5 left-1/2 transform -translate-x-1/2 w-10 h-10 rounded-full bg-pink-accent text-white font-black flex items-center justify-center border-4 border-white">4</span>
+                        <h4 class="font-bold text-base">Haz tu pago</h4>
+                        <p class="text-xs opacity-75 mt-1">Cubre la cuota según tu plan escolar.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-contrast text-center relative pt-8">
+                        <span class="absolute -top-5 left-1/2 transform -translate-x-1/2 w-10 h-10 rounded-full bg-pink-accent text-white font-black flex items-center justify-center border-4 border-white">5</span>
+                        <h4 class="font-bold text-base">Personaliza Horario</h4>
+                        <p class="text-xs opacity-75 mt-1">Elige tus horas ideales semanales y listo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-100 py-16 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-12">
+            <div class="md:col-span-6 space-y-4">
+                <span class="text-3xl font-extrabold tracking-wider text-white">pink<span class="text-rose-400">.</span></span>
+                <p class="text-sm text-stone-400 max-w-sm">Clases presenciales e individuales de inglés para todas las edades.</p>
+                <p class="text-xs text-stone-500">⚠️ Importante: Recuerda llevar tu cuaderno y lápiz a clase.</p>
+            </div>
+            <div class="md:col-span-6 space-y-6">
+                <h3 class="text-lg font-bold text-white tracking-wide">Contacto Directo</h3>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://www.instagram.com/pink.englishclub?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="flex items-center gap-3 p-4 rounded-xl bg-stone-800 border border-stone-700">
+                        <span class="p-2 bg-gradient-to-tr from-yellow-500 via-red-500 to-purple-600 rounded-lg text-white"><i data-lucide="instagram" class="w-5 h-5"></i></span>
+                        <div><div class="text-xs opacity-60">Instagram</div><div class="text-sm font-bold">@pink.englishclub</div></div>
+                    </a>
+                    <a href="https://wa.me/528341036565" target="_blank" class="flex items-center gap-3 p-4 rounded-xl bg-stone-800 border border-stone-700">
+                        <span class="p-2 bg-green-600 rounded-lg text-white"><i data-lucide="phone" class="w-5 h-5"></i></span>
+                        <div><div class="text-xs opacity-60">WhatsApp</div><div class="text-sm font-bold">+52 834 103 6565</div></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE ÉXITO -->
+    <div id="success-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60 hidden p-4">
+        <div class="bg-white text-stone-900 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-6 shadow-2xl relative border border-contrast">
+            <button id="close-modal-btn" class="absolute top-4 right-4 p-2 rounded-full hover:bg-gray-100"><i data-lucide="x" class="w-5 h-5"></i></button>
+            <div class="text-center space-y-3">
+                <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto text-3xl">✓</div>
+                <h3 class="text-2xl font-black">Cita Apartada</h3>
+                <p class="text-sm opacity-85" id="modal-summary-text"></p>
+            </div>
+            <div class="flex flex-col gap-3">
+                <a id="btn-modal-whatsapp" href="#" target="_blank" class="w-full py-3.5 rounded-full text-center font-bold text-white bg-emerald-600 flex items-center justify-center gap-2">
+                    <i data-lucide="send" class="w-4 h-4"></i> Confirmar WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vinculación del archivo JS externo -->
+    <script src="script.js"></script>
+</body>
+</html>

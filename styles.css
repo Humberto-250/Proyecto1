@@ -1,0 +1,59 @@
+/* Definición de la paleta de colores según requerimientos de la marca */
+:root {
+    --color-bg-base: #e1dede;      /* Fondo general */
+    --color-text-main: #17140d;    /* Fuentes */
+    --color-bg-contrast: #cfcac3;  /* Contrastes y bordes */
+    
+    /* Acento estético moderno para complementar la marca "Pink" */
+    --color-pink-accent: #e8a8b0;
+    --color-pink-hover: #d39199;
+}
+
+body {
+    background-color: var(--color-bg-base);
+    color: var(--color-text-main);
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Clases utilitarias personalizadas */
+.text-main {
+    color: var(--color-text-main);
+}
+
+.border-contrast {
+    border-color: var(--color-bg-contrast);
+}
+
+.bg-contrast-light {
+    background-color: rgba(207, 202, 195, 0.4);
+}
+
+.bg-contrast-medium {
+    background-color: rgba(207, 202, 195, 0.6);
+}
+
+.bg-pink-accent {
+    background-color: var(--color-pink-accent);
+}
+
+.bg-pink-accent:hover {
+    background-color: var(--color-pink-hover);
+}
+
+.header-nav {
+    background-color: var(--color-bg-base);
+}
+
+.menu-movil {
+    background-color: var(--color-bg-base);
+}
+#Etiqueta-Costos-Planes{
+    background-color: #ffffffc9;
+}
+#Estilo-Nav{
+    font-size: 16px;
+    font-family: "Fira Sans Extra Condensed", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
